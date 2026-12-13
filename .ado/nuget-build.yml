@@ -22,10 +22,10 @@ steps:
     displayName: 'Apply nuget tag'
 
   - task: UseDotNet@2
-    displayName: 'Use NetCore 9.0.x'
+    displayName: 'Use .NET 11.0.x'
     inputs:
       packageType: 'sdk'
-      version: '9.0.x'
+      version: '11.0.x'
 
   - task: DotNetCoreCLI@2
     displayName: 'Restore'
